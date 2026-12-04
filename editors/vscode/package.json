@@ -53,9 +53,9 @@
         ]
     },
     "devDependencies": {
-        "gulp": "^4.0.2",
+        "gulp": "^5.0.1",
         "gulp-yaml": "^2.0.4",
-        "js-yaml": "^4.1.0",
+        "js-yaml": "^4.3.0",
         "vsce": "^2.9.2",
         "vscode-tmgrammar-test": "^0.1.1"
     },
